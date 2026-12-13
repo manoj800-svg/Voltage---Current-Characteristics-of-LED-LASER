@@ -10,7 +10,8 @@
 - FOM-1A module, Optical patch cords.
 - FOM-1B module, Optical patch cords.
 ---
-## PROCEDURE for LED CHARACTERISTICS
+## PROCEDURE for LED CHARACTERISTICs
+
 - Make sure that the FOM-1A module is OFF.
 - Keep the intensity control plot fully anticlockwise.
 - Keep signal selector switch on CW position.
@@ -59,28 +60,15 @@ Key points:
 
 ## TABULATION LED Characteristics (850 nm)
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
+<img width="1242" height="1445" alt="image" src="https://github.com/user-attachments/assets/5d60c64c-565d-4a7f-9193-afc6fff044e6" />
 
-<img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
-
-## TABULATION LASER Characteristics (1310 nm)
-
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
----
 
 ## MODEL GRAPH
-*(Insert IV characteristics graph and optical power plots here)*
+<img width="917" height="1430" alt="image" src="https://github.com/user-attachments/assets/388a2a02-c77d-4a48-b474-e15091d46262" />
+<img width="1303" height="1600" alt="image" src="https://github.com/user-attachments/assets/d4ae5135-7d6d-4c8c-ad4d-05ac3c847b00" />
+
 
 ---
 
 ## RESULT
 - The VI characteristics of the fiber optic LED and LASER were studied.  
-
